@@ -12,13 +12,43 @@
 
 Duplicate Hunter finds exact copies, similar photos, the same video or song saved twice, old app files and duplicate folders. It keeps the best copy of each, puts the rest in a 30-day bin, and has no internet access at all.
 
-- Exact copies, checked byte for byte with SHA-256
-- Similar photos (bursts, edits, resized and messenger copies) found by an offline AI model, with the best shot picked for you
-- The same video or song at another quality, older app files, and duplicate folders
-- Keeps the best copy by your own rules; only exact copies are ticked for you
-- Everything removed goes to a 30-day bin with Put back, and the last copy is never touched
-- Storage map, photo clean-up, weekly hunt and Duplicate Guard
-- No internet access, no adverts, no tracking
+### Finding duplicates
+
+- **Exact copies:** Matched by size, then a quick fingerprint, then a full SHA-256 check, so only true byte-for-byte copies count.
+- **Similar photos:** Bursts, edits, resized and messenger copies, matched by an offline AI model. Strict, Balanced or Loose.
+- **Best shot:** In each set of similar photos the sharpest, biggest and best-exposed one is starred, and blurry shots are flagged.
+- **Videos and music:** The same video at another quality, or the same song at another bitrate, matched by its picture or sound. The better one is kept.
+- **App files:** Old copies of the same app file are grouped and the newest version is kept.
+- **Duplicate folders:** Whole folders with the same contents, shown side by side.
+
+### Keeping the right copy
+
+- **Keep rules:** Protected folders, camera, on the phone not the SD card, clean names, shallowest folder, oldest or newest. Drag to put them in your order.
+- **Your pick wins:** Pin any copy and it is always the one kept.
+- **Only the safe ones ticked:** Exact copies are ticked for you; similar photos, videos and folders are never ticked automatically.
+- **Compare:** Side by side or with a wipe slider, with size, resolution, date and folder differences listed.
+- **Swipe review:** Go through photos one at a time: keep or bin.
+
+### Safety
+
+- **30-day bin:** Everything removed waits in the bin, with Put back. You choose how long it is kept.
+- **Never the last copy:** Duplicate Hunter will not remove the last copy of any file.
+- **Camera folders protected:** Your camera photos and videos are never ticked for you.
+- **Exclusions:** Leave out any folder or file type, and set a minimum file size.
+
+### More ways to free space
+
+- **Storage map:** A ring chart of your folders, biggest first, so the space hogs stand out.
+- **Photo clean-up:** Large files, old files, empty files and folders, screenshots, big videos and blurry photos in one place.
+- **Reports:** A PDF summary or a CSV of every group and file.
+- **App folders:** Optional Shizuku support to look inside Android/data too.
+
+### Working for you
+
+- **Weekly hunt:** Runs while the phone is charging and idle, then tells you what it found. Binning exact copies automatically is optional and off.
+- **Duplicate Guard:** Tells you when a new photo, download or file is already on your phone. Off until you switch it on.
+- **Widget and tile:** A home-screen widget showing your savings, and a Quick Settings tile to start a hunt.
+- **Already got it?:** Share any file to Duplicate Hunter to check if it is already on your phone.
 
 ## Download the Duplicate Hunter APK
 
